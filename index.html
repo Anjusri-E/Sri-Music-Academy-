@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="en">
@@ -1303,4 +1304,1039 @@ window.addEventListener("scroll", () => {
 
 
 </body>
+=======
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sri Music Academy</title>
+
+  <!-- Glide.js Carousel -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@glidejs/glide@3.6.0/dist/css/glide.core.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide@3.6.0/dist/glide.min.js"></script>
+
+  <!-- Lightbox2 for popups -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+
+<!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: false,  // Set to false if you want it to repeat every scroll
+    mirror: true  // Allows animation even when scrolling back up
+  });
+</script>
+
+  <style>
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Segoe UI', sans-serif;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: #333;
+  }
+
+  nav {
+    background: linear-gradient(to right, #ec4899, #f59e0b);
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+  }
+
+  nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+  }
+
+  nav ul li a:hover {
+    text-decoration: underline;
+  }
+
+  nav ul li a {
+  transition: all 0.3s ease;
+}
+
+
+  nav ul li a.active {
+    border-bottom: 2px solid white;
+    font-weight: bold;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #4f46e5;
+  }
+
+  .review-card {
+    background: linear-gradient(to right, #fef3c7, #fde68a);
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid #f59e0b;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+  }
+
+  .review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  }
+
+  .stars {
+    color: #f59e0b;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+
+  .grid {
+    display: grid;
+    gap: 25px;
+  }
+
+  .grid-cols-3 {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+
+  footer {
+    background: #7c3aed;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+  }
+
+  .glide__slide img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    display: block;
+    margin: 0 auto;
+  }
+
+  .glide__arrows {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 20px;
+  }
+
+  .glide__arrow {
+    background: #9333ea;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-size: 1.2rem;
+  }
+
+  .glide__arrow:hover {
+    background: #6b21a8;
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .fab {
+    transition: transform 0.3s ease;
+  }
+
+  .fab:hover {
+    transform: scale(1.2);
+  }
+
+  .card {
+    transition: transform 0.3s ease;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+  }
+
+  /* Full-width section default */
+  section {
+    width: 100%;
+    padding: 80px 20px;
+    margin: 0 auto;
+    max-width: 100%;
+    scroll-margin-top: 100px;
+    box-sizing: border-box;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  /* For full-width image rows */
+  .full-width-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  /* Responsive flex layout */
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .col-50 {
+    flex: 1 1 50%;
+    padding: 20px;
+  }
+
+  /* Responsive fix for mobile */
+  @media (max-width: 768px) {
+    .col-50 {
+      flex: 1 1 100%;
+    }
+  }
+
+  /* Fix: summary clickable cursor */
+  summary {
+    cursor: pointer;
+  }
+
+
+#faqs {
+  min-height: 300px;
+  padding-top: 60px;
+}
+section {
+  scroll-margin-top: 90px;
+}
+
+
+
+</style>
+
+  <script src="https://cdn.jsdelivr.net/npm/@glidejs/glide@3.6.0/dist/glide.min.js"></script>
+
+</head>
+<body>
+
+
+<!-- Navigation -->
+
+  <nav style="background: linear-gradient(to right, #ec4899, #f59e0b); padding: 1rem 2rem; position: sticky; top: 0; z-index: 999;">
+  <div style="max-width: 1200px; margin: auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+    
+    <!-- Left: Logo + Site Title -->
+    <div style="display: flex; align-items: center; gap: 10px;">
+      <img src="logo.png" alt="Sri Music Academy Logo" style="height: 40px; width: auto;">
+      <span style="color: white; font-size: 1.6rem; font-weight: bold;">Sri Music Academy</span>
+    </div>
+
+    
+    <!-- Right: Navigation Links -->
+    <ul style="list-style: none; display: flex; gap: 1.5rem; margin: 0; padding: 0;">
+      <li><a href="#home" style="color: white; text-decoration: none; font-weight: 500;">Home</a></li>
+      <li><a href="#about" style="color: white; text-decoration: none; font-weight: 500;">About</a></li>
+      <li><a href="#guru" style="color: white; text-decoration: none; font-weight: 500;">Guru</a></li>
+      <li><a href="#courses" style="color: white; text-decoration: none; font-weight: 500;">Courses</a></li>
+      <li><a href="#gallery" style="color: white; text-decoration: none; font-weight: 500;">Gallery</a></li>
+      <li><a href="#reviews" style="color: white; text-decoration: none; font-weight: 500;">Reviews</a></li>
+      <li><a href="#contact" style="color: white; text-decoration: none; font-weight: 500;">Contact</a></li>
+      <li><a href="#faqs" style="color: white; text-decoration: none; font-weight: 500;">FAQs</a></li>
+</ul>
+  </div>
+</nav>
+
+
+<!-- Hero / Home Section -->
+
+<!-- Home / Hero Section -->
+<section id="home" style="
+  background: url('Keyboard.png') center/cover no-repeat;
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+">
+
+  <!-- Dark Black Overlay -->
+  <div style="
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); data-aos="fade-up" 
+    z-index: 1;></div>
+  
+
+  <!-- Text Content -->
+  <div data-aos="fade-up" style="position: relative; z-index: 2; max-width: 800px; padding: 20px;">
+    <h1 style="font-size: 3rem;">Welcome to <span style="color: #facc15;">Sri Music Academy</span></h1>
+    <p style="font-size: 1.2rem; margin-top: 20px;">
+      Discover your rhythm, feel the melody, and let music guide your soul.
+    </p>
+    <a href="https://forms.gle/EXSm4o6yRon4ey3D9" 
+   target="_blank" 
+   style="display: inline-block; margin-top: 30px; padding: 12px 30px; background-color: #bd1313; color: white; border-radius: 8px; text-decoration: none; font-weight: bold;">
+  🎵 Join Now
+</a>
+
+  </div>
+
+</section>
+
+<section id="home" data-aos="fade-up" style="padding: 100px 20px; background: linear-gradient(to right, #fdf2f8, #fff7ed);">
+  <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 40px;">
+
+    <!-- Left: Text Content -->
+    <div style="flex: 1 1 500px;">
+      <h1 style="font-family: 'Playfair Display', serif; font-size: 3rem; color: #080210; text-align: left; margin-bottom: 20px;">
+        Welcome to Sri Music Academy
+      </h1>
+
+      <p style="font-size: 1.2rem; color: #4b5563; text-align: left; line-height: 1.8; margin-bottom: 20px;">
+        At Sri Music Academy, we believe music is not just an art—it's a journey of the soul. Established in <strong>2002</strong>, we’ve trained hundreds of aspiring artists across genres and generations.
+      </p>
+
+      <p style="font-size: 1.1rem; color: #374151; text-align: left; line-height: 1.8; margin-bottom: 20px;">
+        Under the visionary guidance of <strong>Guru Sri Eaga Ramarao</strong>, a renowned educator and performer, our academy provides a perfect blend of traditional rigor and modern flexibility. Whether you're drawn to the intricate melodies of Carnatic music or the universal appeal of Western compositions, we have a path for you.
+      </p>
+
+      <p style="font-size: 1.1rem; color: #cc0707; text-align: left; line-height: 1.8; margin-bottom: 20px;">
+        <strong>Government Registered in 2024</strong>, Sri Music Academy stands as a certified institution for musical excellence in Telangana.
+      </p>
+
+      <ul style="list-style-type: disc; color: #444; font-size: 1rem; margin-left: 20px; padding-left: 20px;">
+        <li>✔️ Individual attention with personalized mentoring</li>
+        <li>✔️ Flexible online & offline classes</li>
+        <li>✔️ Annual student performances and certifications</li>
+        <li>✔️ Instrumental and vocal coaching from beginner to advanced</li>
+      </ul>
+
+      <div style="margin-top: 30px; text-align: left;">
+        <a href="https://forms.gle/EXSm4o6yRon4ey3D9" 
+           target="_blank" 
+           style="display: inline-block; margin-top: 30px; padding: 12px 30px; background-color: #b328ea; color: white; border-radius: 8px; text-decoration: none; font-weight: bold;">
+          🎵 Enroll Now
+        </a>
+      </div>
+    </div>
+
+    <!-- Right: Image -->
+    <div style="flex: 1 1 400px;">
+      <img src="student.jpg" alt="Sri Music Academy" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.1);" />
+    </div>
+
+  </div>
+</section>
+
+
+<!-- About Us -->
+<section id="about" data-aos="fade-up" style="background: #eef2ff; padding: 80px 20px;">
+  <div style="display: flex; flex-wrap: wrap; align-items: stretch; max-width: 1200px; margin: auto;">
+
+
+    <!-- Left Image -->
+    <div style="flex: 1 1 500px; min-height: 100%; max-height: 100%; overflow: hidden;" data-aos="fade-right">
+      <img src="34.jpg" alt="About Sri Music Academy" style="width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 12px;">
+    </div>
+
+    <!-- Right Text -->
+    <div style="flex: 1 1 600px; padding: 30px;" data-aos="fade-left">
+      <h2 style="font-size: 2.3rem; color: #4f46e5; margin-bottom: 25px;">About Us</h2>
+
+      <p style="font-size: 1rem; line-height: 1.7; color: #374151; margin-bottom: 18px; text-align: justify;">
+        <strong>Sri Music Academy</strong> was established in <strong>2002</strong> with a mission to make quality music education accessible, inspiring, and rooted in tradition. Founded by <strong>Guru Sri Eaga Ramarao</strong>, it has grown into a respected institution nurturing hundreds of students across Hyderabad and beyond.
+      </p>
+
+      <p style="font-size: 1rem; line-height: 1.7; color: #374151; margin-bottom: 18px; text-align: justify;">
+        With over two decades of experience in CBSE and ICSE schools, Guru Ramarao simplifies complex musical concepts for all ages. His blend of discipline, patience, and creativity helps students become emotionally connected to music.
+      </p>
+
+      <p style="font-size: 0.95rem; line-height: 1.7; color: #444; background: #fff; padding: 18px; border-left: 4px solid #7e22ce; border-radius: 8px;">
+        “Music is not taught, it is experienced. When we teach with heart, students don’t just learn — they transform.” <br>
+        <em>– Guru Eaga Ramarao</em>
+      </p>
+
+      <ul style="margin-left: 20px; padding-left: 20px; font-size: 0.95rem; color: #374151; line-height: 1.7; margin-top: 20px;">
+       <li>✔️ Holistic training in both <strong>vocal</strong> and <strong>instrumental</strong> music</li>
+      <li>✔️ Specializations in <strong>Carnatic classical</strong>, <strong>light music</strong>, <strong>film songs</strong>, and <strong>Western music</strong></li>
+      <li>✔️ Classes tailored for <strong>children, teenagers, adults, and senior citizens</strong></li>
+      <li>✔️ Exam preparation for <strong>music certifications</strong> ( university boards,Trinity)</li>
+      <li>✔️ Focus on <strong>stage performance, confidence building</strong>, and creative expression</li>
+    
+      </ul>
+
+      <p style="font-size: 1rem; line-height: 1.7; color: #374151; margin-top: 25px; text-align: justify;">
+        With a growing alumni network and official registration by the <strong>Telangana Government in 2024</strong>, Sri Music Academy continues to be a trusted space for genuine music learning. Join our journey today. 🎶
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Institute Highlight Section -->
+<section data-aos="fade-up" style="background-color: #f9fafb; padding: 60px 20px;">
+
+  <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 40px;">
+
+    <!-- Left: Text Content -->
+    <div style="flex: 1 1 500px;">
+      <h2 style="font-size: 2.5rem; color: #000; font-weight: bold; font-family: 'Segoe UI', sans-serif;">
+        Discover the magic of <span style="color: #dc2626;">Music Education</span> at Sri Music Academy
+      </h2>
+      <p style="margin: 20px 0; font-size: 1.1rem; color: #374151; font-family: 'Segoe UI', sans-serif;">
+        With over 20 years of expertise, Sri Music Academy offers structured programs tailored to all age groups. 
+        Our unique blend of traditional values and modern pedagogy makes learning music enjoyable, disciplined, and enriching. 
+        From schools to passionate individuals, we bring out the rhythm and melody in every soul.
+      </p>
+      <a href="#admissions" style="background-color: #dc2626; color: white; padding: 12px 30px; text-decoration: none; border-radius: 6px; font-weight: bold; display: inline-block;">
+        Know More
+      </a>
+    </div>
+
+    <!-- Right: Image -->
+    <div style="flex: 1 1 500px;">
+      <img src="12.jpg" alt="Students Learning Music" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Guru Section -->
+<section id="guru" data-aos="zoom-in-up" style="background-color: #fdf2f8;>
+
+  <div style="max-width: 1100px; margin: auto; display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+     <!-- Guru Text Content -->
+    <div style="flex: 2 1 600px;">
+      <section id="guru" data-aos="zoom-in-up"></section>
+      <h2 style="text-align: center; color: #7e22ce; font-size: 2.5rem; margin-bottom: 20px;"> Meet Our Guru</h2>
+    
+    <!-- Guru Image -->
+    <div style="flex: 1 1 350px; text-align: center;">
+      <img src="1.jpg" alt="Guru Sri Eaga Ramarao" style="max-width: 100%; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.15);" />
+</div>
+
+     
+    <!-- third Image -->
+    <div style="flex:1 1 250px; text-align: center;">
+      <img src="25.jpg" alt="Guru in Action" style="max-width: 100%; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.2);">
+    </div>
+
+   
+
+      <p style="font-size: 1.15rem; color: #374151; line-height: 1.8; margin-bottom: 15px; text-align: justify;">
+        <strong>Sri Eaga Ramarao</strong> is the guiding light behind Sri Music Academy — a passionate musician,performer,composer,educator, and mentor with over <strong>20 years</strong> of dedicated teaching experience.He holds a <strong>Postgraduate degree in Music</strong> from Potti Sreeramulu Telugu University and has dedicated his life to nurturing talent across generations.
+    . He has empowered <strong>hundreds of students</strong> to find their voice, their rhythm, and their love for sound.
+      </p>
+
+
+      <p style="font-size: 1.15rem; color: #374151; line-height: 1.8; margin-bottom: 15px; text-align: justify;">
+        As a faculty member in reputed institutions like <strong>DPS Hyderabad, Orchids International School,Global Inernational School and Jain International School</strong>, he has transformed school music programs and mentored thousands of students in both <strong>Carnatic classical and Western musical traditions</strong>.
+      </p>
+
+      <p style="font-size: 1.15rem; color: #374151; line-height: 1.8; margin-bottom: 15px; text-align: justify;">
+        Sri Music Academy is not just a school — it’s a sanctuary of expression where <strong>students of all ages</strong> are welcomed with open arms. Whether you're a child taking your first note or an adult reigniting a lifelong dream, the academy fosters a friendly, inclusive, and deeply musical environment. Every class is a celebration of melody and learning.
+      </p>
+
+      <p style="font-size: 1.1rem; color: #444; background: #fff; padding: 16px; border-left: 4px solid #9333ea; border-radius: 8px; margin-bottom: 20px;">
+        “Music is not age-bound. It is heart-bound. At this academy, everyone — young or old — discovers the rhythm within.”<br>
+        <em>– Guru Sri Eaga Ramarao</em>
+      </p>
+
+      <ul style="padding-left: 20px; margin-bottom: 20px; font-size: 1rem; color: #374151; line-height: 1.7;">
+        <li>🎶 Founder of Sri Music Academy, inspiring students since 2002</li>
+        <li>🎓 Postgraduate in Music from PS Telugu University</li>
+        <li>🏆 Guinness World Record Coordinator – Mass Musical Events</li>
+        <li>🎓 Certified trainer for Trinity College of Music (London) exams</li>
+        <li>🎤 Experienced in Carnatic, Light, Devotional, Film, and Western music styles</li>
+        <li>🧑‍🏫 Former Music Faculty in DPS, Orchids, and Jain International Schools</li>
+        <li>🎹 Expert in keyboard, harmonium, piano, and Indian vocal music</li>
+      </ul>
+
+      <p style="font-size: 1.15rem; color: #374151; line-height: 1.8; text-align: justify;">
+        His vision is clear — to create a space where music is not taught with pressure, but with <strong>patience, joy, and personal care</strong>. Under his guidance, students have developed exceptional understanding of <strong>ragas, rhythms, classical frameworks, and soulful expression</strong>. His compassionate approach and deep subject knowledge make him a revered guru in the music community. Students trained by him have gone on to win competitions, perform on stage, and pursue careers in music and education. He continues to inspire young and old with his vision of music as a path to inner excellence.
+    </div>
+  </div>
+</section>
+
+
+<!-- Courses -->
+<!-- Courses -->
+
+<section id="courses" data-aos="fade-up" style="background-color: #fdf2f8; padding: 60px 20px;">
+  <h2 style="text-align: center; font-size: 2.5rem; color: #4f46e5; margin-bottom: 40px;">
+    Our <span style="color: #e11d48;">Courses</span>
+  </h2>
+
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; max-width: 1200px; margin: auto;">
+    
+    <!-- Keyboard -->
+    <div style="background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden;" data-aos="zoom-in" data-aos-delay="0">
+      <img src="Keyboard.png" alt="Keyboard Course" style="width: 100%; height: 180px; object-fit: cover;">
+      <div style="padding: 20px;">
+        <h3 style="text-align: center;">🎹 Keyboard</h3>
+        <p style="text-align: center; font-size: 0.95rem; color: #4b5563;">
+          Learn Melody, Master Chords, Rhythms, Songs and theory for all levels.
+        </p>
+      </div>
+    </div>
+
+    <!-- Guitar -->
+    <div style="background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden;" data-aos="zoom-in" data-aos-delay="100">
+      <img src="guitar.jpg" alt="Guitar Course" style="width: 100%; height: 180px; object-fit: cover;">
+      <div style="padding: 20px;">
+        <h3 style="text-align: center;">🎸 Guitar</h3>
+        <p style="text-align: center; font-size: 0.95rem; color: #4b5563;">
+          Master Strumming, Chords, Scales, Indian Songs.
+        </p>
+      </div>
+    </div>
+
+    <!-- Vocals -->
+    <div style="background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden;" data-aos="zoom-in" data-aos-delay="200">
+      <img src="vocal 2.jpg" alt="Vocals" style="width: 100%; height: 180px; object-fit: cover">
+      <div style="padding: 20px;">
+        <h3 style="text-align: center;">🎤 Vocals</h3>
+        <p style="text-align: center; font-size: 0.95rem; color: #4b5563;">
+          Classical, Indian, devotional, Songs and film song training.
+        </p>
+      </div>
+    </div>
+
+    <!-- Indian Classical -->
+    <div style="background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden;" data-aos="zoom-in" data-aos-delay="300">
+      <img src="Indian Classical.jpg" alt="Indian Classical" style="width: 100%; height: 180px; object-fit: cover;">
+      <div style="padding: 20px;">
+        <h3 style="text-align: center;">🎶 Indian Classical</h3>
+        <p style="text-align: center; font-size: 0.95rem; color: #4b5563;">
+          In-depth raga and tala-based vocal training.
+        </p>
+      </div>
+    </div>
+
+    <!-- Western Music -->
+  <div style="background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden;" data-aos="zoom-in" data-aos-delay="400">
+      <img src="Western Music.png" alt="Western Music" style="width: 100%; height: 180px; object-fit: cover;">
+      <div style="padding: 20px;">
+        <h3 style="text-align: center;">🎼 Western Music</h3>
+        <p style="text-align: center; font-size: 0.95rem; color: #4b5563;">
+          Staff notation, Chords, Scales, harmony, and piano preparation.
+        </p>
+      </div>
+    </div>
+
+    <!-- Light & Devotional -->
+    <div style="background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden;" data-aos="zoom-in" data-aos-delay="500">
+      <img src="Light & devotional.jpg" alt="Light & Devotional" style="width: 100%; height: 180px; object-fit: cover;">
+      <div style="padding: 20px;">
+        <h3 style="text-align: center;">🎤 Light & Devotional</h3>
+        <p style="text-align: center; font-size: 0.95rem; color: #4b5563;">
+          Songs, bhajans, Keerthanas and regional folk music styles.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+<!-- Gallery Section -->
+<!-- Gallery Section -->
+<section id="gallery" data-aos="fade-up" style="padding: 40px 20px 30px;">
+  <h2>Gallery</h2>
+  <div class="glide">
+    <div class="glide__track" data-glide-el="track">
+      <ul class="glide__slides">
+        <li class="glide__slide"><img src="Bouquet.jpg" alt="Gallery Image 33"></li>
+        <li class="glide__slide"><img src="sunitha.jpg" alt="Gallery Image 2"></li>
+        <li class="glide__slide"><img src="24.jpg" alt="Gallery Image 2"></li>
+        <li class="glide__slide"><img src="3.jpg" alt="Gallery Image 3"></li>
+        <li class="glide__slide"><img src="5.jpg" alt="Gallery Image 5"></li>
+        <li class="glide__slide"><img src="6.jpg" alt="Gallery Image 6"></li>
+        <li class="glide__slide"><img src="7.jpg" alt="Gallery Image 7"></li>
+        <li class="glide__slide"><img src="8.jpg" alt="Gallery Image 8"></li>
+        <li class="glide__slide"><img src="9.jpg" alt="Gallery Image 9"></li>
+        <li class="glide__slide"><img src="10.jpg" alt="Gallery Image 10"></li>
+        <li class="glide__slide"><img src="11.jpg" alt="Gallery Image 11"></li>
+        <li class="glide__slide"><img src="12.jpg" alt="Gallery Image 12"></li>
+         <li class="glide__slide"><img src="31.jpg" alt="Gallery Image 29"></li>
+        <li class="glide__slide"><img src="13.jpg" alt="Gallery Image 13"></li>
+        <li class="glide__slide"><img src="14.jpg" alt="Gallery Image 14"></li>
+        <li class="glide__slide"><img src="15.jpg" alt="Gallery Image 15"></li>
+        <li class="glide__slide"><img src="16.jpg" alt="Gallery Image 16"></li>
+        <li class="glide__slide"><img src="17.jpg" alt="Gallery Image 17"></li>
+        <li class="glide__slide"><img src="18.jpg" alt="Gallery Image 18"></li>
+        <li class="glide__slide"><img src="19.jpg" alt="Gallery Image 19"></li>
+        <li class="glide__slide"><img src="21.jpg" alt="Gallery Image 20"></li>
+        <li class="glide__slide"><img src="22.jpg" alt="Gallery Image 21"></li>
+        <li class="glide__slide"><img src="23.jpg" alt="Gallery Image 22"></li>
+        <li class="glide__slide"><img src="2.jpg" alt="Gallery Image 23"></li>
+        <li class="glide__slide"><img src="26.jpg" alt="Gallery Image 24"></li>
+         <li class="glide__slide"><img src="27.jpg" alt="Gallery Image 25"></li>
+          <li class="glide__slide"><img src="28.jpg" alt="Gallery Image 26"></li>
+           <li class="glide__slide"><img src="29.jpg" alt="Gallery Image 27"></li>
+            <li class="glide__slide"><img src="30.jpg" alt="Gallery Image 28"></li>
+             <li class="glide__slide"><img src="32.jpg" alt="Gallery Image 30"></li>
+      </ul>
+    </div>
+
+    <!-- Navigation arrows -->
+    <div class="glide__arrows" data-glide-el="controls">
+      <button class="glide__arrow glide__arrow--left" data-glide-dir="<">❮</button>
+      <button class="glide__arrow glide__arrow--right" data-glide-dir=">">❯</button>
+    </div>
+  </div>
+</section>
+
+ 
+<!-- Reviews -->
+<section id="reviews" style="background:#fce7f3;" data-aos="fade-up">
+
+  <h2>What Our Students Say about us </h2>
+  <div class="grid grid-cols-3">
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"I started vocal classes and my son joined piano lessons at Sri Music Academy. Ramarao Sir is very dedicated and corrects mistakes from the root level. We are more than satisfied with the training."</p>
+      <p><em>— Kavya</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"My son has really developed a love for guitar under Ramarao Sir’s guidance. He’s always enthusiastic after classes. Highly recommended!"</p>
+      <p><em>— Srinivas</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"Ramarao Sir’s approach balances tradition and technique. I found this the best institute after searching a lot for my child. Excellent grooming for music learners."</p>
+      <p><em>— Bhargav B</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"I'm really grateful to be learning Carnatic vocals here. Well-structured sessions with a good pace. I noticed solid improvement in my music understanding."</p>
+      <p><em>— Karunakar Chinnabathini</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"My son is learning vocal music. We’re happy we found Sri Music Academy. Sir's teaching skills make it easy for children to understand and enjoy."</p>
+      <p><em>— Balaswamy Vanteddu</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"My daughters are learning piano from Ramarao Sir. His methods are clear and fun. They’re picking up music very quickly under his guidance."</p>
+      <p><em>— K. Vaishnavi</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"I’m learning guitar and the experience has been fantastic. I’ve progressed a lot and developed a deeper appreciation for music."</p>
+      <p><em>— Christina Sahaya</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"Ramarao Sir observes finger movement and explains patiently. My son is doing really well in keyboard. We’re very happy with the classes."</p>
+      <p><em>— Anusha Ambati</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"I was a student of Ramarao Sir in school and returned as an adult. He corrects mistakes with care and makes each class meaningful. Truly a blessing!"</p>
+      <p><em>— Rani MSP</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"My 5-year-old enjoys every session and retains what she learns. I highly recommend Ramarao Garu for Carnatic vocal training."</p>
+      <p><em>— Parent</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"Sir ensures my son practices properly and explains everything with patience. We’re grateful to have such a great teacher for keyboard."</p>
+      <p><em>— Anusha Ambati</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"Great traditional approach. My child enjoys the classes and improves continuously. Sri Music Academy is truly a gem."</p>
+      <p><em>— Bhargav B</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"Coming back to music after 10 years felt natural thanks to Sir. He is full of wisdom and makes every class an enriching experience."</p>
+      <p><em>— Rani MSP</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"Sir balances discipline with fun. My daughter loves learning music now and is more confident on her own. Thank you so much!"</p>
+      <p><em>— Manjula</em></p>
+    </div>
+
+    <div class="review-card">
+      <p class="stars">★★★★★</p>
+      <p>"I started as a beginner and now play keyboard confidently. Sir focuses on clarity and brings out the best in every student."</p>
+      <p><em>— Namitha</em></p>
+    </div>
+   
+</div>
+</section>
+
+
+<!-- FAQ Section -->
+<section id="faqs" data-aos="fade-up" style="background: #f8f9fa; padding: 60px 20px;">
+  <h2 style="text-align: center; color: #e11d48; font-family: 'Segoe UI', sans-serif; font-size: 2.5rem;">FAQs</h2>
+
+  <div style="max-width: 900px; margin: auto;">
+
+    <!-- Q1 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">What instruments can I learn at your music school?</summary>
+      <p style="margin-top: 10px;">Our music school offers a range of instruments to learn, including piano, guitar, vocals, classical , Western and more. Check our website or contact us to learn more.</p>
+    </details>
+
+    <!-- Q2 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">Do I need any prior music experience to enroll in your classes?</summary>
+      <p style="margin-top: 10px;">No, you do not need any prior experience in music to enroll in our classes. We offer beginner-level courses that are specifically designed for aspirants who are new to music.</p>
+    </details>
+
+    <!-- Q3 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">Do you provide instruments for practice during classes?</summary>
+      <p style="margin-top: 10px;"> We recommend buying the instrument as the teachers will start to give out different exercises & lessons to practice as soon as you join for the classes, which will greatly improve your learning process. Without regular practice learning any kind of music will be challenging and non-progressive which inturn might affect the interest of the students.</p>
+    </details>
+
+    <!-- Q4 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">How long does it take to complete a music course? </summary>
+      <p style="margin-top: 10px;">The period of time that a student is enrolled in the program varies. The longer a person wishes to learn the more they will improve. The basic fundamentals can take about three to six months to learn on average, however; music is so deep & vast, that can be studied for a lifetime.</p>
+    </details>
+
+    <!-- Q5 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">What certifications do I receive after completing a music course?</summary>
+      <p style="margin-top: 10px;">At the end of each course, students receive an benchmarked certificate of completion from University Examinatons etc.</p>
+    </details>
+
+    <!-- Q6 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;"> How long does it take to learn?</summary>
+      <p style="margin-top: 10px;">There is no set answer of how long it takes to learn. This varies from student to student and really depends on the individual, how much practicing you do. Playing is a physical skill so it does take repetition to improve. With quality learning & regular practice, results can be accomplished within a few months or year. Most of our students take lessons on a long term basis because they want to be constantly improve and they find the lessons enjoyable.</p>
+    </details>
+
+    <!-- Q7 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">What are the pricing and charges?</summary>
+      <p style="margin-top: 10px;">The cost of music lessons can vary depending on the mode and the type of lesson.We aim to keep our prices as affordable as possible while still maintaining the highest level of educational ethics possible.Contact us to get a quote!</p>
+    </details>
+
+    <!-- Q8 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">Can I choose two music courses at the same time?</summary>
+      <p style="margin-top: 10px;">Yes, you can opt for two music courses at a time. Both your classes shall be structured in a way they do not clash. Get in touch with us for more information.</p>
+    </details>
+
+    <!-- Q9 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">How long is a typical music lesson?</summary>
+      <p style="margin-top: 10px;">Our range of music lessons typically ranges from 45 minutes to an hour. It's important to inquire about the length of lessons to ensure that they fit within your schedule.</p>
+    </details>
+
+    <!-- Q10 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">Do I need to bring my instrument?</summary>
+      <p style="margin-top: 10px;"> Yes,the student need to bring his/her own instrument to improve,practice and becomes Flexible</p>
+    </details>
+
+ <!-- Q11 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">I don't have any musical background or ability, can I still learn?</summary>
+      <p style="margin-top: 10px;">Yes. Even if you don't have a musical background you can develop any musical skill. By simply finding suitable instructor, practicing the lessons, you will feel positive results. Your determination to achieve something is your best coach!</p>
+    </details>
+
+    <!-- Q12 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">Is 40min class long enough to learn for beginners?</summary>
+      <p style="margin-top: 10px;">Yes. In the beginning the 45min lesson gives the student a lot to practice at home. You could mentally cope with a longer lesson, but playing an instrument also involves a physical skill. To get the physical side down takes spaced repetition. In a basic 40min class, you will get enough material to be able to learn well and develop proper technique.</p>
+    </details>
+    
+     <!-- Q13 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">What are class timings? Can I see the schedule online?</summary>
+      <p style="margin-top: 10px;">Call or stop in to get a list of current available times and register for lessons. We have instructors here Sunday to Saturday, so it’s just a matter of finding a day, time, and teacher that is suitable for you.</p>
+    </details>
+
+    <!-- Q14 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">How much practice should I do each day or week?</summary>
+      <p style="margin-top: 10px;">We recommend a minimum of 20-30 minutes per day, five day’s per week. Although this is the absolute minimum recommendation, students will progress faster and remember more if they are able to practice more often. Short practice sessions done several times per day, every day, works out much better than longer practice sessions a few times per week. For young children, the practicing goes much better if the parent supervises.</p>
+    </details>
+
+<!-- Q15 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">How effective are online classes compared to offline classes ?</summary>
+      <p style="margin-top: 10px;">Our online 1:1 interactive classes are as effective as our offline in-academy or Academy classes, given the student attends the classes regularly and have a regular practice routine that our teacher suggests.</p>
+    </details>
+
+    <!-- Q16 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">What is the main advantage of taking lessons over the internet?</summary>
+      <p style="margin-top: 10px;">In our experience people come to online lessons for variety of reasons including being in a remote area, lack of local teachers, a busy work or family life, the appeal of online lessons, nervousness, or a physical or mental condition which can form a barrier to traditional learning. The quality of lessons we deliver means that people can learn and achieve at the same rate of traditional lessons, and we know this because of our 100% result rate with students very often achieving Merit and Distinction. It's about great teaching, whether online or offline, and we have a fantastic teacher.</p>
+    </details>
+
+    <!-- Q17 -->
+    <details style="margin-bottom: 20px; background: #ffffff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1);">
+      <summary style="font-weight: bold; font-size: 1.2rem;">Why learn from teacher? when I can watch tutorials on Youtube?</summary>
+      <p style="margin-top: 10px;">While we love the vast resources available online, you can’t always know if what you are watching is trustworthy or if someone is giving you bad advice. You also cannot get direct feedback on your own playing. At Sri Music Academy, our highly qualified & experienced teacher will work at your pace, lay a solid foundation of good techniques and practical music theory,Syllabus,customize exercises to fit your specific strengths and weaknesses, and teach you not just how to play one song but to play for a lifetime.</p>
+    </details>
+
+  </div>
+</section>
+
+  </div>
+</section>
+<!-- Contact Section -->
+ <!-- Contact Section -->
+<section id="contact">
+  <!-- Contact content here -->
+</section>
+
+<!-- Footer Section -->
+<footer style="background-color: #1f1f1f; color: white; padding: 40px 20px 20px; font-family: 'Segoe UI', sans-serif;">
+  <div style="max-width: 1200px; margin: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px;">
+    <!-- Column 1: Contact -->
+    <div>
+      <h3>Have a question?</h3>
+      <p>📞 <strong>8639437834</strong></p>
+        <p>📞 <strong>9440453706</strong></p>
+      <p>✉️ <a href="mailto:contact@sri-music-academy.com" style="color: #fff;">contact@sri-music-academy.com</a></p>
+        <a href="https://maps.app.goo.gl/zji2MAm8NQMVM9YY7" 
+     target="_blank" 
+     style="color: #7c3aed; font-weight: bold; text-decoration: underline;">
+    📌 View on Google Maps
+  </a>
+    </div>
+
+    <!-- Column 2: Learn Music -->
+    <div>
+      <h3>Learn Music</h3>
+      <p>At Centre</p>
+      <p>Online Classes</p>
+      <p>1:1 Interaction</p>
+      <p>Live Classes</p>
+    </div>
+
+    <!-- Column 3: Links -->
+    <div>
+      <h3>Relevant Links</h3>
+      <p><a href="#home" style="color: #fff;">Home</a></p>
+      <p><a href="#about" style="color: #fff;">About Us</a></p>
+      <p><a href="#gallery" style="color: #fff;">Gallery</a></p>
+      <p><a href="#reviews" style="color: #fff;">Reviews</a></p>
+      <p><a href="#courses" style="color: #fff;">Courses</a></p>
+      <p><a href="#faqs" style="color: #fff;">FAQs</a></p>
+    </div>
+
+    <!-- Column 4: Courses -->
+    <div>
+      <h3>Our Courses</h3>
+      <p>Keyboard</p>
+      <p>Guitar</p>
+      <p>Vocals</p>
+      <p>Western Music</p>
+    </div>
+
+   <!-- Follow Us Section -->
+<section style="background: #1f1f1f; padding: 40px 0;">
+  <div style="text-align: center; color: white;">
+    <h2 style="font-size: 2.2rem; margin-bottom: 25px; color: white; font-family: 'Segoe UI', sans-serif;">
+      Follow Us
+    </h2>
+    
+    <div style="
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      font-size: 40px;
+    ">
+      <!-- YouTube -->
+      <a href="https://youtube.com/@srimusicacademy-ramarao2691?si=DWgjlFVdfK-yqhmF" 
+         target="_blank" 
+         style="color: #FF0000; transition: transform 0.3s;">
+        <i class="fab fa-youtube"></i>
+      </a>
+
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/sri_music_academy24?igsh=em1udnUyOXlwbWQ4" 
+         target="_blank" 
+         style="color: #E1306C; transition: transform 0.3s;">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <!-- Facebook -->
+      <a href="https://www.facebook.com/share/1BiGjJqRGr/" 
+         target="_blank" 
+         style="color: #1877F2; transition: transform 0.3s;">
+        <i class="fab fa-facebook"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+
+  </div>
+
+  <hr style="margin: 30px 0; border-color: #333;"/>
+
+  <p style="text-align: center; font-size: 0.9rem;">
+    &copy; 2024 Sri Music Academy |All rights reserved. <a href="#" style="color: #7e22ce;">Privacy Policy</a> | <a href="#" style="color: #7e22ce;">Terms of Service.</a>
+  </p>
+</footer>
+
+<!-- Floating Contact Buttons (Right Side) -->
+<div style="position: fixed; bottom: 100px; right: 20px; z-index: 999;">
+  
+  <!-- Phone -->
+  <a href="tel:8639437834" 
+     style="display: block; margin-bottom: 10px; background: white; padding: 12px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); text-align: center;">
+    <i class="fa-solid fa-phone" style="font-size: 28px; color: #333;"></i>
+  </a>
+
+  <!-- WhatsApp -->
+  <a href="https://wa.me/919440453706" target="_blank" 
+     style="display: block; margin-bottom: 10px; background: white; padding: 12px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); text-align: center;">
+    <i class="fa-brands fa-square-whatsapp" style="font-size: 32px; color: #25D366;"></i>
+  </a>
+
+  <!-- Email -->
+  <a href="mailto:contact@sri-music-academy.com" 
+     style="display: block; background: white; padding: 12px; border-radius: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); text-align: center;">
+    <i class="fa-solid fa-envelope" style="font-size: 28px; color: #EA4335;"></i>
+  </a>
+
+</div>
+
+
+<!-- AOS Animation Script -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: false,  // Runs every time you scroll into view
+    mirror: true  // Animates on scroll up as well
+  });
+</script>
+
+<!-- Navbar Active Link Script -->
+<script>
+  const sections = document.querySelectorAll("section");
+const navLinks = document.querySelectorAll("nav ul li a");
+
+window.addEventListener("scroll", () => {
+  let current = "";
+
+  sections.forEach(section => {
+    const sectionTop = section.offsetTop - 120;
+    const sectionHeight = section.clientHeight;
+    if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+      current = section.getAttribute("id");
+    }
+  });
+
+  navLinks.forEach(link => {
+    link.classList.remove("active");
+    if (link.getAttribute("href") === `#${current}`) {
+      link.classList.add("active");
+    }
+  });
+});
+
+</script>
+
+<!-- GlideJS Initialization + Shuffle -->
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const slidesContainer = document.querySelector("#gallery .glide__slides");
+    if (slidesContainer) {
+      const slides = Array.from(slidesContainer.children);
+      const shuffledSlides = slides.sort(() => Math.random() - 0.5);
+      slidesContainer.innerHTML = '';
+      shuffledSlides.forEach(slide => slidesContainer.appendChild(slide));
+    }
+
+    new Glide('.glide', {
+      type: 'carousel',
+      autoplay: 7000,
+      hoverpause: true,
+      perView: 1,
+      animationDuration: 1000
+    }).mount();
+  });
+</script>
+<!-- AOS Animation Stylesheet -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: false,  // Set to false if you want the animation to replay on scroll
+    mirror: true  // Ensures animation plays when scrolling up
+  });
+</script>
+
+
+</body>
+>>>>>>> c6ba6e847d8370a92a41a20194371251f28a2779
 </html>
